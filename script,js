@@ -1,0 +1,14 @@
+// Opening animation
+window.onload = function () {
+    document.body.classList.add("fade-in");
+};
+
+// Closing animation
+function closePage() {
+    document.body.classList.remove("fade-in");
+    document.body.classList.add("fade-out");
+
+    setTimeout(() => {
+        alert("Portfolio Closed");
+    }, 800);
+}
